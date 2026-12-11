@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
   <rect width="160" height="160" rx="36" fill="#fff"/>
   <g transform="translate(80 80) scale(0.155) translate(-302.5 275)">
-    <rect x="475" y="-550" width="130" height="550" fill="#111"/><circle cx="287" cy="-275" r="222" fill="none" stroke="#111" stroke-width="130"/><g stroke="#111" stroke-width="34" stroke-linecap="round"><line x1="333" y1="-263" x2="242" y2="-104"/><line x1="299" y1="-229" x2="116" y2="-229"/><line x1="253" y1="-241" x2="161" y2="-400"/><line x1="241" y1="-287" x2="332" y2="-446"/><line x1="275" y1="-321" x2="458" y2="-321"/><line x1="321" y1="-309" x2="413" y2="-150"/></g>
+    <rect x="475" y="-550" width="130" height="550" fill="#111"/><circle cx="287" cy="-275" r="222" fill="none" stroke="#111" stroke-width="130"/><g stroke="#111" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="361,-232 287,-190 213,-232 213,-318 287,-360 361,-318"/><line x1="361" y1="-232" x2="194" y2="-136"/><line x1="287" y1="-190" x2="120" y2="-286"/><line x1="213" y1="-232" x2="213" y2="-425"/><line x1="213" y1="-318" x2="380" y2="-414"/><line x1="287" y1="-360" x2="454" y2="-264"/><line x1="361" y1="-318" x2="361" y2="-125"/></g>
   </g>
 </svg>
