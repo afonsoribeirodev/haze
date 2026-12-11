@@ -70,8 +70,9 @@ textarea {
 .logo-a {
     /* mesma altura e grossura das letras da Sora: assenta na linha de base como o "o" */
     display: block;
-    position: relative;
-    top: calc(0.012em + 0.6px); /* + 0.6px: em ponto pequeno o SVG arredonda para cima e o "a" ficava acima do "z" e do "e" */
+    /* desce o "a" com transform (não é arredondado ao pixel como o top), para assentar
+       à altura do "e" em qualquer tamanho: correção ótica medida ao pixel */
+    transform: translateY(0.025em);
     width: 0.644em; /* correção ótica: "a" com a largura e a tinta do "h" e do "e" */
     height: 0.574em;
 }

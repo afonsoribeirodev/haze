@@ -144,7 +144,7 @@ for ($k = 0; $k < 3 && count($linhas) < MAX_LINKS; $k++) $linhas[] = ['rede' => 
     <title>Painel — haze</title>
     <link rel="icon" type="image/svg+xml" href="../icone.svg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="painel.css?v=5">
+    <link rel="stylesheet" href="painel.css?v=6">
 </head>
 <body>
 
