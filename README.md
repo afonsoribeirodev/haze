@@ -1,10 +1,10 @@
 # haze
 
-Uma página de perfil com as tuas fotos e redes sociais, ao estilo dos perfis do VSCO, que alojas no teu próprio servidor. Tem um painel com senha para gerires tudo sem mexer no código.
+Uma página de perfil com as tuas fotos e redes sociais, que alojas no teu próprio servidor. Tem um painel com senha para gerires tudo sem mexer no código.
 
 - **Perfil:** foto de perfil, nome, @, bio, botão "Seguir" e "Partilhar".
 - **Fotos:** mosaico de 3 colunas (2 no telemóvel). Ao abrir uma foto, vês a legenda e o local e passas para a seguinte com as setas ou com o dedo.
-- **Links:** Instagram, TikTok, YouTube, X, GitHub, email e outros, em cartões.
+- **Links:** Instagram, TikTok, YouTube, X, email e outros, em cartões.
 - **Painel** (`/painel/`):
   - enviar várias fotos de uma vez, também do telemóvel;
   - arrastar para mudar a ordem;
