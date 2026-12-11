@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>haze</title>
+    <meta name="description" content="Fotos e redes sociais.">
+    <!-- Para quem partilhar o link (WhatsApp, Instagram…), muda estes três para os teus dados:
+    <meta property="og:title" content="O teu nome">
+    <meta property="og:description" content="As minhas fotos e as minhas redes.">
+    <meta property="og:image" content="https://o-teu-dominio/icone-180.png"> -->
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/svg+xml" href="icone.svg">
+    <link rel="apple-touch-icon" href="icone-180.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="perfil.css?v=5">
+</head>
+
+<body>
+
+    <!-- BARRA DE CIMA (fixa): marca "haze" em minúsculas, como a marca do VSCO -->
+    <header class="barra">
+        <a class="barra-marca" href="./" aria-label="haze">h<svg class="barra-marca-a" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="84" y="2" width="16" height="98" rx="2" fill="currentColor"/><circle cx="46" cy="51" r="40" fill="none" stroke="currentColor" stroke-width="15"/><g stroke="currentColor" stroke-width="5" stroke-linecap="round"><line x1="57.00" y1="51.00" x2="59.07" y2="80.21"/><line x1="51.50" y1="60.53" x2="27.24" y2="76.92"/><line x1="40.50" y1="60.53" x2="14.17" y2="47.72"/><line x1="35.00" y1="51.00" x2="32.93" y2="21.79"/><line x1="40.50" y1="41.47" x2="64.76" y2="25.08"/><line x1="51.50" y1="41.47" x2="77.83" y2="54.28"/></g></svg>ze</a>
+        <a class="barra-mini" href="#topo" aria-label="Voltar ao topo">
+            <img data-perfil="avatar" alt="" width="28" height="28">
+            <span data-perfil="arroba-curta"></span>
+        </a>
+        <button type="button" class="barra-partilhar" data-partilhar aria-label="Partilhar perfil">
+            <i class="fa-solid fa-arrow-up-from-bracket" aria-hidden="true"></i>
+        </button>
+    </header>
+
+    <!-- PERFIL: foto à esquerda, nome, @, bio e botões.
+         O conteúdo vem de fotos/perfil.json (editado no painel) e é posto pelo perfil.js -->
+    <section class="perfil a-carregar" id="topo">
+        <img class="perfil-avatar" data-perfil="avatar" alt="" width="480" height="480">
+        <div class="perfil-info">
+            <h1 data-perfil="nome"></h1>
+            <p class="perfil-arroba" data-perfil="arroba"></p>
+            <p class="perfil-bio" data-perfil="bio"></p>
+            <p class="perfil-numeros"><strong id="n-fotos">0</strong> fotos<span id="site-sep" hidden> <span aria-hidden="true">·</span> <a id="site-link" href="#"></a></span></p>
+            <div class="perfil-botoes">
+                <a class="botao-seguir" id="botao-seguir" href="#" target="_blank" rel="noopener noreferrer" hidden>Seguir</a>
+                <button type="button" class="botao-secundario" data-partilhar>Partilhar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEPARADORES -->
+    <nav class="separadores" aria-label="Secções do perfil">
+        <button type="button" class="separador is-ativo" data-separador="fotos" aria-pressed="true">Fotos</button>
+        <button type="button" class="separador" data-separador="links" aria-pressed="false">Links</button>
+    </nav>
+
+    <main>
+        <!-- FOTOS: mosaico (perfil.js lê fotos/lista.json) -->
+        <section id="painel-fotos" aria-label="Fotos">
+            <div class="mosaico" id="mosaico"></div>
+            <p class="vazio" id="vazio" hidden>Ainda não há fotos.</p>
+        </section>
+
+        <!-- LINKS: as redes em cartões (perfil.js cria a partir do perfil.json) -->
+        <section id="painel-links" aria-label="Links" hidden>
+            <ul class="links" id="links"></ul>
+            <p class="vazio" id="links-vazio" hidden>Ainda não há links.</p>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© <span id="ano"></span> <span data-perfil="nome"></span> · feito com <a href="https://github.com/afonsoribeirodev/haze" target="_blank" rel="noopener noreferrer">haze</a></p>
+    </footer>
+
+    <!-- FOTO EM GRANDE -->
+    <dialog class="visor" id="visor" aria-label="Foto em grande">
+        <img id="visor-img" alt="">
+        <button type="button" class="visor-fechar" id="visor-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <button type="button" class="visor-seta is-anterior" id="visor-anterior" aria-label="Foto anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+        <button type="button" class="visor-seta is-seguinte" id="visor-seguinte" aria-label="Foto seguinte"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        <div class="visor-texto">
+            <p class="visor-legenda" id="visor-legenda"></p>
+            <p class="visor-contador" id="visor-contador"></p>
+        </div>
+    </dialog>
+
+    <p class="aviso" id="aviso" role="status" aria-live="polite"></p>
+
+    <script src="perfil.js?v=3"></script>
+</body>
+</html>

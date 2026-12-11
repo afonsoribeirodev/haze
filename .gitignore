@@ -1,0 +1,6 @@
+# fotos, perfil e lista: são de quem instala, não vão para o git
+fotos/*
+!fotos/.htaccess
+# senha (hash) e tentativas de login
+privado/config.php
+privado/tentativas.json

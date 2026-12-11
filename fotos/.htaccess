@@ -1,0 +1,4 @@
+# Nesta pasta só há imagens: nunca correr PHP
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
