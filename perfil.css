@@ -82,7 +82,7 @@ button {
     display: block;
     position: relative;
     top: calc(0.012em + 0.6px); /* + 0.6px: em ponto pequeno o SVG arredonda para cima e o "a" ficava acima do "z" e do "e" */
-    width: 0.665em;
+    width: 0.644em; /* correção ótica: "a" com a largura e a tinta do "h" e do "e" */
     height: 0.574em;
 }
 

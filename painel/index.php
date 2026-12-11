@@ -129,7 +129,7 @@ $perfil = entrou() ? ler_perfil() : perfil_padrao();
 $e = fn($v) => htmlspecialchars((string) $v, ENT_QUOTES);
 
 // o logótipo: "haze" com o "a" em forma de lente
-$logo = 'h<svg class="logo-a" viewBox="-30 -562 665 574" aria-hidden="true" focusable="false"><rect x="487" y="-550" width="118" height="550" fill="currentColor"/><circle cx="287" cy="-275" r="239" fill="none" stroke="currentColor" stroke-width="96"/><g stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="363,-231 287,-187 211,-231 211,-319 287,-363 363,-319"/><line x1="363" y1="-231" x2="164" y2="-116"/><line x1="287" y1="-187" x2="88" y2="-302"/><line x1="211" y1="-231" x2="211" y2="-461"/><line x1="211" y1="-319" x2="410" y2="-434"/><line x1="287" y1="-363" x2="486" y2="-248"/><line x1="363" y1="-319" x2="363" y2="-89"/></g></svg>ze';
+$logo = 'h<svg class="logo-a" viewBox="-35 -562 644 574" aria-hidden="true" focusable="false"><rect x="472" y="-550" width="112" height="550" fill="currentColor"/><circle cx="287" cy="-275" r="242" fill="none" stroke="currentColor" stroke-width="90"/><g stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="366,-230 287,-184 208,-230 208,-320 287,-366 366,-321"/><line x1="366" y1="-230" x2="161" y2="-111"/><line x1="287" y1="-184" x2="82" y2="-302"/><line x1="208" y1="-230" x2="208" y2="-466"/><line x1="208" y1="-320" x2="413" y2="-439"/><line x1="287" y1="-366" x2="492" y2="-248"/><line x1="366" y1="-321" x2="366" y2="-84"/></g></svg>ze';
 
 // linhas do formulário dos links (mais 3 vazias para acrescentar)
 $linhas = $perfil['links'];
@@ -144,7 +144,7 @@ for ($k = 0; $k < 3 && count($linhas) < MAX_LINKS; $k++) $linhas[] = ['rede' => 
     <title>Painel — haze</title>
     <link rel="icon" type="image/svg+xml" href="../icone.svg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="painel.css?v=4">
+    <link rel="stylesheet" href="painel.css?v=5">
 </head>
 <body>
 
