@@ -22,17 +22,19 @@
 
     const PADRAO = { nome: 'O teu nome', arroba: '', bio: '', avatar: '', seguir: '', links: [] };
 
-    /* ícone e nome de cada rede (Font Awesome; o Bump tem imagem própria) */
+    /* ícone e nome de cada rede (Font Awesome; a Bump e o Tidal têm imagem própria) */
     const REDES = {
         instagram: ['fa-brands fa-instagram', 'Instagram'],
         tiktok: ['fa-brands fa-tiktok', 'TikTok'],
         youtube: ['fa-brands fa-youtube', 'YouTube'],
-        x: ['fa-brands fa-x-twitter', 'X'],
+        x: ['fa-brands fa-x-twitter', 'X (Twitter)'],
+        snapchat: ['fa-brands fa-snapchat', 'Snapchat'],
         threads: ['fa-brands fa-threads', 'Threads'],
         facebook: ['fa-brands fa-facebook', 'Facebook'],
         linkedin: ['fa-brands fa-linkedin', 'LinkedIn'],
         github: ['fa-brands fa-github', 'GitHub'],
         spotify: ['fa-brands fa-spotify', 'Spotify'],
+        tidal: ['', 'Tidal'],
         pinterest: ['fa-brands fa-pinterest', 'Pinterest'],
         whatsapp: ['fa-brands fa-whatsapp', 'WhatsApp'],
         bump: ['', 'Bump'],
@@ -84,9 +86,9 @@
             const a = document.createElement('a');
             a.href = seguro(l.url);
             if (!/^mailto:/i.test(l.url)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-            if (l.rede === 'bump') {
+            if (l.rede === 'bump' || l.rede === 'tidal') {
                 const img = document.createElement('img');
-                img.src = 'bump.svg'; img.alt = ''; img.width = 22; img.height = 22;
+                img.src = l.rede + '.svg'; img.alt = ''; img.width = 22; img.height = 22;
                 a.appendChild(img);
             } else {
                 const i = document.createElement('i');
