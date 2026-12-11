@@ -129,7 +129,7 @@ $perfil = entrou() ? ler_perfil() : perfil_padrao();
 $e = fn($v) => htmlspecialchars((string) $v, ENT_QUOTES);
 
 // o logótipo: "haze" com o "a" em forma de lente
-$logo = 'h<svg class="logo-a" viewBox="-30 -562 665 574" aria-hidden="true" focusable="false"><rect x="475" y="-550" width="130" height="550" fill="currentColor"/><circle cx="287" cy="-275" r="222" fill="none" stroke="currentColor" stroke-width="130"/><g stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="361,-232 287,-190 213,-232 213,-318 287,-360 361,-318"/><line x1="361" y1="-232" x2="194" y2="-136"/><line x1="287" y1="-190" x2="120" y2="-286"/><line x1="213" y1="-232" x2="213" y2="-425"/><line x1="213" y1="-318" x2="380" y2="-414"/><line x1="287" y1="-360" x2="454" y2="-264"/><line x1="361" y1="-318" x2="361" y2="-125"/></g></svg>ze';
+$logo = 'h<svg class="logo-a" viewBox="-30 -562 665 574" aria-hidden="true" focusable="false"><rect x="487" y="-550" width="118" height="550" fill="currentColor"/><circle cx="287" cy="-275" r="239" fill="none" stroke="currentColor" stroke-width="96"/><g stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="363,-231 287,-187 211,-231 211,-319 287,-363 363,-319"/><line x1="363" y1="-231" x2="164" y2="-116"/><line x1="287" y1="-187" x2="88" y2="-302"/><line x1="211" y1="-231" x2="211" y2="-461"/><line x1="211" y1="-319" x2="410" y2="-434"/><line x1="287" y1="-363" x2="486" y2="-248"/><line x1="363" y1="-319" x2="363" y2="-89"/></g></svg>ze';
 
 // linhas do formulário dos links (mais 3 vazias para acrescentar)
 $linhas = $perfil['links'];
