@@ -129,7 +129,7 @@ $perfil = entrou() ? ler_perfil() : perfil_padrao();
 $e = fn($v) => htmlspecialchars((string) $v, ENT_QUOTES);
 
 // o logótipo: "haze" com o "a" em forma de lente
-$logo = 'h<svg class="logo-a" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="84" y="2" width="16" height="98" rx="2" fill="currentColor"/><circle cx="46" cy="51" r="40" fill="none" stroke="currentColor" stroke-width="15"/><g stroke="currentColor" stroke-width="5" stroke-linecap="round"><line x1="57" y1="51" x2="59.07" y2="80.21"/><line x1="51.5" y1="60.53" x2="27.24" y2="76.92"/><line x1="40.5" y1="60.53" x2="14.17" y2="47.72"/><line x1="35" y1="51" x2="32.93" y2="21.79"/><line x1="40.5" y1="41.47" x2="64.76" y2="25.08"/><line x1="51.5" y1="41.47" x2="77.83" y2="54.28"/></g></svg>ze';
+$logo = 'h<svg class="logo-a" viewBox="-30 -562 665 574" aria-hidden="true" focusable="false"><rect x="475" y="-550" width="130" height="550" fill="currentColor"/><circle cx="287" cy="-275" r="222" fill="none" stroke="currentColor" stroke-width="130"/><g stroke="currentColor" stroke-width="34" stroke-linecap="round"><line x1="333" y1="-263" x2="242" y2="-104"/><line x1="299" y1="-229" x2="116" y2="-229"/><line x1="253" y1="-241" x2="161" y2="-400"/><line x1="241" y1="-287" x2="332" y2="-446"/><line x1="275" y1="-321" x2="458" y2="-321"/><line x1="321" y1="-309" x2="413" y2="-150"/></g></svg>ze';
 
 // linhas do formulário dos links (mais 3 vazias para acrescentar)
 $linhas = $perfil['links'];
@@ -144,7 +144,7 @@ for ($k = 0; $k < 3 && count($linhas) < MAX_LINKS; $k++) $linhas[] = ['rede' => 
     <title>Painel — haze</title>
     <link rel="icon" type="image/svg+xml" href="../icone.svg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="painel.css?v=2">
+    <link rel="stylesheet" href="painel.css?v=3">
 </head>
 <body>
 

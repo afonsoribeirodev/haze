@@ -68,10 +68,12 @@ textarea {
 }
 
 .logo-a {
+    /* mesma altura e grossura das letras da Sora: assenta na linha de base como o "o" */
     display: block;
-    width: 0.56em;
-    height: 0.56em;
-    margin: 0 0.01em 0 0.02em;
+    position: relative;
+    top: 0.012em;
+    width: 0.665em;
+    height: 0.574em;
 }
 
 .logo-grande {
