@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
-  <rect width="160" height="160" rx="36" fill="#fff"/>
-  <g transform="translate(80 80) scale(0.215) translate(-292 275)">
-    <rect x="454" y="-550" width="130" height="550" fill="#111"/><circle cx="287" cy="-275" r="232" fill="none" stroke="#111" stroke-width="110"/><g stroke="#111" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="357,-234 287,-194 217,-234 217,-316 287,-356 357,-316"/><line x1="357" y1="-234" x2="172" y2="-128"/><line x1="287" y1="-194" x2="102" y2="-301"/><line x1="217" y1="-234" x2="217" y2="-448"/><line x1="217" y1="-316" x2="402" y2="-422"/><line x1="287" y1="-356" x2="472" y2="-249"/><line x1="357" y1="-316" x2="357" y2="-102"/></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -575 600 600" color="#111">
+  <!-- favicon do haze: só o "a" em lente; preto no tema claro, branco no tema escuro -->
+  <style>@media (prefers-color-scheme: dark) { svg { color: #fff; } }</style>
+  <rect x="454" y="-550" width="130" height="550" fill="currentColor"/><circle cx="287" cy="-275" r="232" fill="none" stroke="currentColor" stroke-width="110"/><g stroke="currentColor" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" fill="none"><polygon points="357,-234 287,-194 217,-234 217,-316 287,-356 357,-316"/><line x1="357" y1="-234" x2="172" y2="-128"/><line x1="287" y1="-194" x2="102" y2="-301"/><line x1="217" y1="-234" x2="217" y2="-448"/><line x1="217" y1="-316" x2="402" y2="-422"/><line x1="287" y1="-356" x2="472" y2="-249"/><line x1="357" y1="-316" x2="357" y2="-102"/></g>
 </svg>
