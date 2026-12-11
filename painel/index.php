@@ -142,6 +142,8 @@ for ($k = 0; $k < 3 && count($linhas) < MAX_LINKS; $k++) $linhas[] = ['rede' => 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>Painel — haze</title>
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../icone-32.png">
     <link rel="icon" type="image/svg+xml" href="../icone.svg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="painel.css?v=6">
